@@ -1,0 +1,41 @@
+# EventSphere 5
+
+> An event management platform with ticketing, RSVPs, and live streaming integration
+
+## ✨ Features
+- User authentication with JWT tokens
+- Complete CRUD operations for resources
+- RESTful API with proper HTTP status codes
+- Database migrations and schema management
+- Docker containerization with docker-compose
+- Professional error handling and validation
+- API documentation and testing
+
+## 🧰 Tech Stack
+React, FastAPI, PostgreSQL, Redis, HTML, CSS
+
+## 🏗️ Architecture
+Modern FastAPI backend with React frontend, RESTful API, and database persistence
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Docker & Docker Compose
+- SQLite / PostgreSQL
+
+### Setup
+
+```bash
+# Clone the repository
+git clone https://github.com/elitsuri/eventsphere-5
+cd eventsphere-5
+
+# Copy environment variables
+cp .env.example .env
+```
+
+### Run
+
+```bash
+docker compose up --build
+```
